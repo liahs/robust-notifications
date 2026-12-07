@@ -1,5 +1,9 @@
 # Teton Challenge, Robust Mobile Notifications
 
+> **Solution:** the service is in [`service/`](service/README.md) (TypeScript, Node 24+, no runtime
+> dependencies). Run it with `make gateway`, then `make service`, then `make smoke` / `make check` / `make chaos`.
+> The writeup is in [`SUBMISSION.md`](SUBMISSION.md).
+
 > **No prior experience required. The solution is the signal.**
 > Every submission gets feedback within 7 days. → `info@teton.ai`
 

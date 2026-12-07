@@ -12,3 +12,6 @@ build/
 *.log
 .env
 .env.local
+
+# notification service local database
+service/data/

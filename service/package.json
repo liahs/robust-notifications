@@ -1,0 +1,19 @@
+{
+  "name": "teton-notification-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Robust push notification delivery service. TypeScript run directly by Node 24+; no runtime dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}
