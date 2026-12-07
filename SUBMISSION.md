@@ -2,7 +2,7 @@
 
 - **Name:** Shailen Chhetri
 - **Email:** liahschhetri2@gmail.com
-- **Fork:** https://github.com/liahs/careers-challenge-notifications
+- **Fork:** https://github.com/liahs/robust-notifications
 
 ---
 
