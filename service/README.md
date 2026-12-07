@@ -1,5 +1,7 @@
 # Notification service
 
+The writeup (stack, tradeoffs, results) is in [`SUBMISSION.md`](../SUBMISSION.md).
+
 TypeScript on Node 24. Node runs the `.ts` files directly by stripping the types, so there is
 **no build step and no runtime dependencies**. `node:http` serves the API, global `fetch`
 calls the gateway, `node:sqlite` stores state and `node:test` runs the tests. `typescript` and

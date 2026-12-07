@@ -27,6 +27,8 @@ make chaos       # kill -9 mid-run + restart + check
 make test        # unit tests;  make typecheck for tsc
 ```
 
+How it works, configuration and a code map: [`service/README.md`](service/README.md).
+
 ## Reported metrics
 
 From `make check`. Latency is measured from `/notify` accepting the event to the gateway accepting the push:
